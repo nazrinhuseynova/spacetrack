@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --bg-space: #040914;
+  --bg-panel: #091326;
+  --bg-card: #0d1b36;
+  --border-cyan: rgba(34, 211, 238, 0.22);
+  --text-primary: #eef6ff;
+  --text-muted: #8aa4c8;
+}
+
+html,
+body {
+  background-color: var(--bg-space);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
